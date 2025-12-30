@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 - Jai Shree Shyam</title>
+    <style>
+        /* Royal Dharmik & Party Theme */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background: radial-gradient(circle, #600000, #000000); 
+            color: #fff;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        /* Ad Container Styling */
+        .ad-slot {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            margin: 10px 0;
+            overflow: hidden;
+            z-index: 100;
+        }
+
+        .main-card {
+            margin: 20px 0;
+            width: 90%;
+            max-width: 450px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            border: 3px solid #ffd700;
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
+            animation: fadeIn 1.5s ease-in;
+            z-index: 10;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .shyam-slogan {
+            color: #ffd700;
+            font-size: 1.4rem;
+            font-weight: bold;
+            text-shadow: 0 0 10px #ff0000;
+            margin-bottom: 10px;
+        }
+
+        .main-img {
+            width: 100%;
+            border-radius: 15px;
+            border: 2px solid #ffd700;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            color: #ffd700;
+            text-shadow: 2px 2px 15px #ff4500;
+            margin: 10px 0;
+        }
+
+        .from-name {
+            font-size: 1.8rem;
+            color: #00ffcc;
+            font-weight: bold;
+            margin: 15px 0;
+            display: block;
+        }
+
+        .input-section {
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 15px;
+            border: 1px solid #ffd700;
+            margin-top: 20px;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 12px;
+            border-radius: 5px;
+            border: 2px solid #ffd700;
+            font-size: 1.1rem;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        .btn-magic {
+            background: linear-gradient(45deg, #ffd700, #ff8c00);
+            color: #000;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        #shareSection {
+            display: none;
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            border: 2px dashed #ffd700;
+        }
+
+        .shyam-ashirwad {
+            color: #ffd700;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .whatsapp-btn {
+            background: #25d366;
+            color: white;
+            padding: 15px;
+            text-decoration: none;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- TOP AD CODE -->
+    <div class="ad-slot">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '660a5514a96932eccd83cf319a452faf',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="https://www.highperformanceformat.com/660a5514a96932eccd83cf319a452faf/invoke.js"></script>
+    </div>
+
+    <div class="main-card">
+        <div class="shyam-slogan">🚩 जय श्री श्याम 🚩</div>
+        
+        <img src="images.jpeg" alt="New Year 2026" class="main-img">
+
+        <h1>Happy New Year 2026</h1>
+        <div id="displayName" class="from-name">Wishes From Gaurav Sarswat</div>
+
+        <div id="inputArea" class="input-section">
+            <p style="color: gold; margin-bottom: 10px;">Apna Naam Likhein:</p>
+            <input type="text" id="nameInput" placeholder="Yahan naam likhein...">
+            <button class="btn-magic" onclick="showShare()">Magic Dekhein ✨</button>
+        </div>
+
+        <div id="shareSection">
+            <div style="font-size: 1.1rem;">
+                Ab is link ko apne <b>20 dosto</b> ko WhatsApp par share karein aur <br>
+                <span class="shyam-ashirwad">🙏 भगवान खाटू श्याम का आशीर्वाद पाएं 🙏</span>
+            </div>
+            <a href="#" id="waLink" class="whatsapp-btn">
+                WhatsApp par share karein
+            </a>
+        </div>
+    </div>
+
+    <!-- BOTTOM AD CODE -->
+    <div class="ad-slot">
+        <script type="text/javascript">
+            atOptions = {
+                'key' : '660a5514a96932eccd83cf319a452faf',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {}
+            };
+        </script>
+        <script type="text/javascript" src="https://www.highperformanceformat.com/660a5514a96932eccd83cf319a452faf/invoke.js"></script>
+    </div>
+
+    <script>
+        // Name Detection from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const sender = urlParams.get('n');
+        if (sender) {
+            document.getElementById('displayName').innerText = "Wishes From: " + decodeURIComponent(sender);
+        }
+
+        // Show Share Logic
+        function showShare() {
+            const name = document.getElementById('nameInput').value;
+            if (name.trim() === "") {
+                alert("Kripya apna naam likhein!");
+                return;
+            }
+
+            document.getElementById('inputArea').style.display = 'none';
+            document.getElementById('shareSection').style.display = 'block';
+            document.getElementById('displayName').innerText = "Wishes From: " + name;
+
+            const baseUrl = window.location.href.split('?')[0];
+            const finalLink = baseUrl + "?n=" + encodeURIComponent(name);
+
+            const msg = `✨ *${name}* ne aapke liye kuch khaas bheja hai! \n\nनीचे नीली लाइन पर क्लिक करके देखें 👇\n${finalLink}\n\n🚩 *इसे 20 दोस्तों को भेजें और खाटू श्याम बाबा का आशीर्वाद पाएं!* 🚩`;
+            
+            document.getElementById('waLink').href = "https://api.whatsapp.com/send?text=" + encodeURIComponent(msg);
+        }
+
+        // Firecrackers Background Animation
+        const canvas = document.getElementById('fireworks');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let particles = [];
+        function Particle(x, y, color) {
+            this.x = x; this.y = y; this.color = color;
+            this.velocity = { x: (Math.random() - 0.5) * 8, y: (Math.random() - 0.5) * 8 };
+            this.alpha = 1;
+            this.draw = function() {
+                ctx.globalAlpha = this.alpha;
+                ctx.beginPath(); ctx.arc(this.x, this.y, 2, 0, Math.PI * 2);
+                ctx.fillStyle = this.color; ctx.fill();
+            };
+            this.update = function() {
+                this.x += this.velocity.x; this.y += this.velocity.y;
+                this.alpha -= 0.01;
+            };
+        }
+
+        function createFirework() {
+            const x = Math.random() * canvas.width;
+            const y = Math.random() * canvas.height / 2;
+            const colors = ['#ffd700', '#ff0000', '#00ffcc', '#ffffff'];
+            for (let i = 0; i < 40; i++) particles.push(new Particle(x, y, colors[Math.floor(Math.random()*colors.length)]));
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.1)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+            particles.forEach((p, i) => {
+                if (p.alpha > 0) { p.update(); p.draw(); }
+                else particles.splice(i, 1);
+            });
+            if (Math.random() < 0.05) createFirework();
+        }
+        animate();
+    </script>
+</body>
+</html>
